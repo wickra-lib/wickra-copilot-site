@@ -13,3 +13,22 @@ Wickra Copilot separates grounding from generation: a Rust core folds market mic
 ## Ecosystem
 - [Wickra](https://wickra.org): The core streaming-indicator library the copilot is built on.
 - [Docs](https://docs.wickra.org): Documentation for the Wickra core.
+
+## Pages
+
+- [Demo](https://copilot.wickra.org/demo): the indicator core running in the browser.
+- [Benchmarks](https://copilot.wickra.org/benchmarks): measured cost, with the commands that reproduce it.
+- [About](https://copilot.wickra.org/about): what it is, who it is for, how it is built.
+- [Wickra Copilot for Rust](https://copilot.wickra.org/api/rust): install line and a first example.
+- [Wickra Copilot for Python](https://copilot.wickra.org/api/python): install line and a first example.
+- [Wickra Copilot for Node.js](https://copilot.wickra.org/api/node): install line and a first example.
+- [Wickra Copilot for WebAssembly](https://copilot.wickra.org/api/wasm): install line and a first example.
+- [Wickra Copilot for C and C++](https://copilot.wickra.org/api/c): install line and a first example.
+- [Wickra Copilot for C#](https://copilot.wickra.org/api/csharp): install line and a first example.
+- [Wickra Copilot for Go](https://copilot.wickra.org/api/go): install line and a first example.
+- [Wickra Copilot for Java](https://copilot.wickra.org/api/java): install line and a first example.
+- [Wickra Copilot for R](https://copilot.wickra.org/api/r): install line and a first example.
+
+## Ecosystem
+
+- [Wickra ecosystem](https://wickra.org/llms.txt): the core library, its documentation and all products built on it.
