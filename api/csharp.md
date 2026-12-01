@@ -4,7 +4,7 @@ Idiomatic .NET over the C ABI. Construct a `Copilot` from a JSON spec, then driv
 with `Command(json) -> json`.
 
 ```bash
-dotnet add package WickraCopilot
+dotnet add package Wickra.Copilot
 ```
 
 ```csharp
