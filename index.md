@@ -1,15 +1,17 @@
 ---
 layout: home
-title: Wickra Copilot — a local market copilot grounded in real microstructure
+title: "Wickra Copilot — a local, offline-first market copilot"
 titleTemplate: false
 
 hero:
-  name: "Wickra Copilot"
+  name: "Wickra Copilot "
   text: "A local market copilot."
   tagline: "Grounded in real order-book, liquidation and funding microstructure — not vibes. Derive hard facts with the Wickra core, then ask any LLM (or none). LLM-agnostic, offline-first, read-only."
   image:
     src: /wickra-mark.svg
     alt: Wickra Copilot
+    width: 320
+    height: 320
   actions:
     - theme: brand
       text: View on GitHub
@@ -49,7 +51,7 @@ const installTabs = [
   { label: 'Rust',   lang: 'bash', code: 'cargo add wickra-copilot' },
   { label: 'WASM',   lang: 'bash', code: 'npm install wickra-copilot-wasm' },
   { label: 'C',      lang: 'bash', code: '# prebuilt header + library from GitHub releases:\n# github.com/wickra-lib/wickra-copilot/releases' },
-  { label: 'C#',     lang: 'bash', code: 'dotnet add package WickraCopilot' },
+  { label: 'C#',     lang: 'bash', code: 'dotnet add package Wickra.Copilot' },
   { label: 'Go',     lang: 'bash', code: 'go get github.com/wickra-lib/wickra-copilot-go' },
   { label: 'Java',   lang: 'xml',  code: '<!-- Maven Central -->\n<dependency>\n  <groupId>org.wickra</groupId>\n  <artifactId>wickra-copilot</artifactId>\n  <version>0.2.3</version>\n</dependency>' },
   { label: 'R',      lang: 'r',    code: 'install.packages("wickracopilot", repos = "https://wickra-lib.r-universe.dev")' },
