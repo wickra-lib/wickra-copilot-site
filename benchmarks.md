@@ -3,13 +3,7 @@ title: Benchmarks
 description: "The copilot's deterministic cost is dominated by folding feed snapshots (order book, trades, funding, open interest, liquidations) into facts and assembling a MarketContext…"
 ---
 
-# Benchmarks
-
-::: tip Looking for the indicator library's numbers?
-This page is about Wickra Copilot. Wickra's own indicator benchmarks — the
-comparison against TA-Lib, talipp, pandas-ta and the other Rust TA crates —
-live at [wickra.org](https://wickra.org/benchmarks).
-:::
+# Wickra Copilot benchmarks
 
 The copilot's deterministic cost is dominated by folding feed snapshots (order
 book, trades, funding, open interest, liquidations) into facts and assembling a
@@ -65,5 +59,3 @@ These figures bound the context-build overhead only. End-to-end time in a real
 `ask` run is dominated by the LLM round-trip, which these in-process benchmarks
 deliberately exclude — the copilot's job is to build the grounding fast; the model
 provider owns the rest.
-
-The numbers above are the ones in the repository's [`BENCHMARKS.md`](https://github.com/wickra-lib/wickra-copilot/blob/main/BENCHMARKS.md), measured with the commands it names.

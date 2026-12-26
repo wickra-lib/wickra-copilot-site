@@ -16,7 +16,6 @@ Wickra Copilot separates grounding from generation: a Rust core folds market mic
 
 ## Pages
 
-- [Demo](https://copilot.wickra.org/demo): the indicator core running in the browser.
 - [Benchmarks](https://copilot.wickra.org/benchmarks): measured cost, with the commands that reproduce it.
 - [About](https://copilot.wickra.org/about): what it is, who it is for, how it is built.
 - [Wickra Copilot for Rust](https://copilot.wickra.org/api/rust): install line and a first example.

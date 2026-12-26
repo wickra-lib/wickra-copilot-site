@@ -41,7 +41,7 @@ features:
     details: A ContextSpec is a set of symbols, a lookback and the facts to derive. Because it is data, the exact same MarketContext crosses the C ABI and WASM unchanged.
   - icon: 🌐
     title: 10 languages
-    details: "The core is a JSON-over-C-ABI data API (Copilot::command) in Rust, Python, Node.js, WASM, C, C++, C#, Go, Java and R, plus a command-line reference consumer."
+    details: "Every binding sends the same JSON commands to Copilot::command — set_spec, then build_context for the facts, or query to turn a question into tool calls over them — and the wickra-copilot CLI does it from a shell."
 ---
 
 <script setup>
@@ -138,5 +138,5 @@ derived from the same typed microstructure feeds that
 [`wickra-exchange`](https://github.com/wickra-lib/wickra-exchange) produce, so the
 copilot reasons over exactly the numbers a backtest or a live chart would see.
 
-> Wickra Copilot is a software library, not a trading system, and gives no financial
-> advice — use at your own risk.
+> A narrated answer is a model's reading of the facts, not advice to trade on.
+> The [Wickra disclaimer](https://wickra.org/about#disclaimer) applies.
