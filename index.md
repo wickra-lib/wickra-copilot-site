@@ -83,11 +83,14 @@ const copilot = new Copilot(spec)
 const context = JSON.parse(copilot.command(JSON.stringify({ cmd: 'build_context', feeds })))
 for (const fact of context.facts) console.log(fact.human)`
 
-const cliCode = `# Build the market context and print its derived facts (deterministic, offline):
-wickra-copilot context --spec golden/specs/dump.json --feeds golden/feeds
+const cliCode = `# In a checkout of the repository; the tool wants the spec under the key "spec":
+echo "{\\"spec\\":$(cat golden/specs/dump.json)}" > dump.json
+
+# Build the market context and print its derived facts (deterministic, offline):
+wickra-copilot context --spec dump.json --feeds golden/feeds
 
 # Build the context and ask a local LLM to explain it (Ollama, no API key):
-wickra-copilot ask --spec golden/specs/dump.json --feeds golden/feeds \\
+wickra-copilot ask --spec dump.json --feeds golden/feeds \\
   --question "Why did BTC just dump?" --provider ollama`
 
 const snippetTabs = [
