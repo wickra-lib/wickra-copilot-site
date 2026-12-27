@@ -48,7 +48,7 @@ features:
 const installTabs = [
   { label: 'Python', lang: 'bash', code: 'pip install wickra-copilot' },
   { label: 'Node',   lang: 'bash', code: 'npm install wickra-copilot' },
-  { label: 'Rust',   lang: 'bash', code: 'cargo add wickra-copilot' },
+  { label: 'Rust',   lang: 'bash', code: 'cargo add wickra-copilot-core' },
   { label: 'WASM',   lang: 'bash', code: 'npm install wickra-copilot-wasm' },
   { label: 'C',      lang: 'bash', code: '# prebuilt header + library from GitHub releases:\n# github.com/wickra-lib/wickra-copilot/releases' },
   { label: 'C#',     lang: 'bash', code: 'dotnet add package Wickra.Copilot' },

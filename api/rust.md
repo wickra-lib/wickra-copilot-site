@@ -4,11 +4,11 @@ The native crate. Fold a `ContextSpec` over a feed with `build_context`, or driv
 `Copilot` handle with the JSON command protocol every other binding uses.
 
 ```bash
-cargo add wickra-copilot
+cargo add wickra-copilot-core
 ```
 
 ```rust
-use copilot_core::{build_context, ContextSpec, FeedSnapshot};
+use wickra_copilot_core::{build_context, ContextSpec, FeedSnapshot};
 use std::collections::BTreeMap;
 
 let spec = ContextSpec::from_json(SPEC).expect("valid spec");
