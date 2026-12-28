@@ -27,12 +27,14 @@ Python, Node.js, WASM and — over a C ABI — C, C++, C#, Go, Java and R.
 
 ## Open source
 
-Released under the **MIT OR Apache-2.0** license — permissive, OSI-approved, free for
-any use including commercial. Source, issues and releases on
-[GitHub](https://github.com/wickra-lib/wickra-copilot).
+In the [repository](https://github.com/wickra-lib/wickra-copilot), `copilot-core` derives
+the facts and `copilot-llm` alone talks to a model endpoint, with your key read from the
+environment. License:
+[MIT](https://github.com/wickra-lib/wickra-copilot/blob/main/LICENSE-MIT) or
+[Apache-2.0](https://github.com/wickra-lib/wickra-copilot/blob/main/LICENSE-APACHE).
 
 ## Disclaimer
 
-Wickra Copilot is a software library, **not** a trading system, and is provided
-**as-is with no warranty**. It surfaces facts and narrates them; it does not give
-financial advice. Use it at your own risk.
+The facts in a `MarketContext` are computed; the prose around them is written by the
+model you chose, and can be wrong. Neither is financial advice.
+The [Wickra disclaimer](https://wickra.org/about#disclaimer) applies.

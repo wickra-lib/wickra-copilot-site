@@ -1,15 +1,17 @@
 ---
 layout: home
-title: Wickra Copilot — a local market copilot grounded in real microstructure
+title: "Wickra Copilot — a local, offline-first market copilot"
 titleTemplate: false
 
 hero:
-  name: "Wickra Copilot"
+  name: "Wickra Copilot "
   text: "A local market copilot."
   tagline: "Grounded in real order-book, liquidation and funding microstructure — not vibes. Derive hard facts with the Wickra core, then ask any LLM (or none). LLM-agnostic, offline-first, read-only."
   image:
     src: /wickra-mark.svg
     alt: Wickra Copilot
+    width: 320
+    height: 320
   actions:
     - theme: brand
       text: View on GitHub
@@ -39,17 +41,17 @@ features:
     details: A ContextSpec is a set of symbols, a lookback and the facts to derive. Because it is data, the exact same MarketContext crosses the C ABI and WASM unchanged.
   - icon: 🌐
     title: 10 languages
-    details: "The core is a JSON-over-C-ABI data API (Copilot::command) in Rust, Python, Node.js, WASM, C, C++, C#, Go, Java and R, plus a command-line reference consumer."
+    details: "Every binding sends the same JSON commands to Copilot::command — set_spec, then build_context for the facts, or query to turn a question into tool calls over them — and the wickra-copilot CLI does it from a shell."
 ---
 
 <script setup>
 const installTabs = [
   { label: 'Python', lang: 'bash', code: 'pip install wickra-copilot' },
   { label: 'Node',   lang: 'bash', code: 'npm install wickra-copilot' },
-  { label: 'Rust',   lang: 'bash', code: 'cargo add wickra-copilot' },
+  { label: 'Rust',   lang: 'bash', code: 'cargo add wickra-copilot-core' },
   { label: 'WASM',   lang: 'bash', code: 'npm install wickra-copilot-wasm' },
   { label: 'C',      lang: 'bash', code: '# prebuilt header + library from GitHub releases:\n# github.com/wickra-lib/wickra-copilot/releases' },
-  { label: 'C#',     lang: 'bash', code: 'dotnet add package WickraCopilot' },
+  { label: 'C#',     lang: 'bash', code: 'dotnet add package Wickra.Copilot' },
   { label: 'Go',     lang: 'bash', code: 'go get github.com/wickra-lib/wickra-copilot-go' },
   { label: 'Java',   lang: 'xml',  code: '<!-- Maven Central -->\n<dependency>\n  <groupId>org.wickra</groupId>\n  <artifactId>wickra-copilot</artifactId>\n  <version>0.2.4</version>\n</dependency>' },
   { label: 'R',      lang: 'r',    code: 'install.packages("wickracopilot", repos = "https://wickra-lib.r-universe.dev")' },
@@ -81,11 +83,14 @@ const copilot = new Copilot(spec)
 const context = JSON.parse(copilot.command(JSON.stringify({ cmd: 'build_context', feeds })))
 for (const fact of context.facts) console.log(fact.human)`
 
-const cliCode = `# Build the market context and print its derived facts (deterministic, offline):
-wickra-copilot context --spec golden/specs/dump.json --feeds golden/feeds
+const cliCode = `# In a checkout of the repository; the tool wants the spec under the key "spec":
+echo "{\\"spec\\":$(cat golden/specs/dump.json)}" > dump.json
+
+# Build the market context and print its derived facts (deterministic, offline):
+wickra-copilot context --spec dump.json --feeds golden/feeds
 
 # Build the context and ask a local LLM to explain it (Ollama, no API key):
-wickra-copilot ask --spec golden/specs/dump.json --feeds golden/feeds \\
+wickra-copilot ask --spec dump.json --feeds golden/feeds \\
   --question "Why did BTC just dump?" --provider ollama`
 
 const snippetTabs = [
@@ -136,5 +141,5 @@ derived from the same typed microstructure feeds that
 [`wickra-exchange`](https://github.com/wickra-lib/wickra-exchange) produce, so the
 copilot reasons over exactly the numbers a backtest or a live chart would see.
 
-> Wickra Copilot is a software library, not a trading system, and gives no financial
-> advice — use at your own risk.
+> A narrated answer is a model's reading of the facts, not advice to trade on.
+> The [Wickra disclaimer](https://wickra.org/about#disclaimer) applies.

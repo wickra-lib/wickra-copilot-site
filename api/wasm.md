@@ -5,13 +5,12 @@ A `wasm-bindgen` build for the browser and other WebAssembly runtimes. The same
 path that produces byte-identical output to the parallel build.
 
 ```bash
-npm install wickra-copilot-wasm
+npm install wickra-copilot-wasm    # a build for bundlers, ready on import
+# without a bundler, from the repository: wasm-pack build bindings/wasm --target web
 ```
 
 ```javascript
-import init, { Copilot } from 'wickra-copilot-wasm'
-
-await init()
+import { Copilot } from 'wickra-copilot-wasm'
 
 const spec = JSON.stringify({
   symbols: ['BTCUSDT'],
